@@ -1,0 +1,137 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;}
+
+/*  apply a natural box layout model to all elements  */
+* { -moz-box-sizing: border-box; -webkit-box-sizing: border-box; box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    justify-content: center;
+    padding: 0.75rem;
+}
+
+nav button {
+    padding: 0.7rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border: 3px solid #333;
+    border-radius: 8px;
+    background-color: #333;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    letter-spacing: 1px;
+}
+
+nav button:hover {
+    background-color: #fff;
+    color: #333;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(51, 51, 51, 0.4);
+}
+
+nav button:active {
+    transform: translateY(-1px);
+}
+
+#senatorsHere {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+#senatorsHere figure {
+    margin: 0;
+    padding: 0;
+    width: 170px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#senatorsHere figure img {
+    width: 100%;
+    display: block;
+}
+
+#senatorsHere img {
+    width: 100%;
+}
+
+#senatorsHere figcaption {
+    text-align: center;
+    padding: 0.8rem 0.6rem 0.4rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    word-wrap: break-word;
+    color: #222;
+}
+
+#senatorsHere figure p {
+    text-align: center;
+    padding: 0 0.6rem 0.8rem;
+    margin: 0;
+    font-size: 0.75rem;
+    color: #555;
+    font-weight: 500;
+}
+
+#senatorsHere figure.democrat {
+  background: linear-gradient(135deg, #00AEF3 0%, #0088cc 100%);
+  border: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 16px rgba(0, 174, 243, 0.4);
+}
+
+#senatorsHere figure.democrat:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 174, 243, 0.6);
+}
+
+#senatorsHere figure.democrat figcaption,
+#senatorsHere figure.democrat p {
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+#senatorsHere figure.republican {
+  background: linear-gradient(135deg, #E81B23 0%, #b3141a 100%);
+  border: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 16px rgba(232, 27, 35, 0.4);
+}
+
+#senatorsHere figure.republican:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(232, 27, 35, 0.6);
+}
+
+#senatorsHere figure.republican figcaption,
+#senatorsHere figure.republican p {
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ccc;
+    font-size: 0.9rem;
+    color: #666;
+}

@@ -1,0 +1,31 @@
+@media only screen and (min-width: 35rem) {
+
+    header h1 {
+        font-size: 3rem;
+    }
+
+    #senatorsHere figure {
+        width: 180px;
+        border-radius: 18px;
+    }
+
+    #senatorsHere figure img {
+        height: 210px;
+    }
+
+    #senatorsHere figcaption {
+        font-size: 1rem;
+    }
+
+    #senatorsHere figure p {
+        font-size: 0.8rem;
+    }
+
+    nav button {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+        letter-spacing: 1px;
+        font-weight: 700;
+    }
+
+} /* end media query*/
